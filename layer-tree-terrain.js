@@ -508,7 +508,6 @@ export function addTreeTerrainLayer(lmap, maplibregl) {
           : (args.defaultProjectionData ? args.defaultProjectionData.mainMatrix : args.projectionMatrix);
         const m = new THREE.Matrix4().fromArray(mm);
         const horizontalUnit = originMerc.meterInMercatorCoordinateUnits();
-        // 水平单位沿用种树网格，高程单位跟随当前视图。
         const heightUnit = viewCenter.meterInMercatorCoordinateUnits();
         const l = new THREE.Matrix4()
           .makeTranslation(renderMerc.x, renderMerc.y, 0)
